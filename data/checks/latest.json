@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T08:36:10Z",
+ "generated": "2026-11-29T07:00:01Z",
  "latest": {
   "lexwork-rheinfelden-city|switzerland/aargau/rheinfelden/acts": {
    "attempt": 1,
@@ -23,14 +23,14 @@
     "repo": 32,
     "source_in_scope": 32
    },
-   "check_id": "ch-lexwork-rheinfelden-city-20261128T053819Z",
+   "check_id": "ch-lexwork-rheinfelden-city-20261129T053013Z",
    "commits": null,
    "corpus": "switzerland/aargau/rheinfelden/acts",
    "error": null,
-   "finished": "2026-11-28T05:38:47Z",
+   "finished": "2026-11-29T05:30:41Z",
    "flags": [
     {
-     "detail": "1 of 17 texts differ from the source",
+     "detail": "1 of 19 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
@@ -52,7 +52,7 @@
    },
    "snapshot": "138 entries, 138 in force (rheinfelden.tlex.ch)",
    "source": "lexwork-rheinfelden-city",
-   "started": "2026-11-28T05:38:19Z",
+   "started": "2026-11-29T05:30:13Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -75,7 +75,7 @@
     "not_compared_why": null,
     "ok": false,
     "swept": 6,
-    "versions_checked": 17,
+    "versions_checked": 19,
     "versions_differ": 1
    }
   }
