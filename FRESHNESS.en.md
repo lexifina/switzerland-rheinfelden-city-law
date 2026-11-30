@@ -8,7 +8,7 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Rheinfelden: systematic collection (rheinfelden.tlex.ch) · `switzerland/aargau/rheinfelden/acts`
 
-- The official source last read and every act held here checked against it: **2026-11-29 05:30 UTC**.
+- The official source last read and every act held here checked against it: **2026-11-30 05:31 UTC**.
 - Acts held here: 32; current at the source: 32; changed at the source since the version held here: 0; no longer at the source: 0.
 - Compared with the source in this read: 6 of the 32 acts held here; the others were not compared in this read (see the check's note).
 - Not published: 70 (held here, no longer at the source: 69, in force later: 1); with no reason: 0.
