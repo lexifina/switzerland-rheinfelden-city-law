@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T06:33:54Z",
+ "generated": "2026-12-07T06:29:31Z",
  "latest": {
   "lexwork-rheinfelden-city|switzerland/aargau/rheinfelden/acts": {
    "attempt": 1,
@@ -23,18 +23,18 @@
     "repo": 32,
     "source_in_scope": 32
    },
-   "check_id": "ch-lexwork-rheinfelden-city-20261206T054529Z",
+   "check_id": "ch-lexwork-rheinfelden-city-20261207T053933Z",
    "commits": null,
    "corpus": "switzerland/aargau/rheinfelden/acts",
    "error": null,
-   "finished": "2026-12-06T05:45:51Z",
+   "finished": "2026-12-07T05:39:59Z",
    "flags": [
     {
-     "detail": "1 of 15 texts differ from the source",
+     "detail": "1 of 32 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
-   "gap": 70,
+   "gap": 71,
    "note": "rheinfelden.tlex.ch: index of 138 acts (138 in force); held 32; 0 in force and in scope not held yet, 37 out of scope (land-use plans, concessions, directives, forms: as the builder), 69 published only as PDF; 6 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "no-change",
    "published": {
@@ -52,7 +52,7 @@
    },
    "snapshot": "138 entries, 138 in force (rheinfelden.tlex.ch)",
    "source": "lexwork-rheinfelden-city",
-   "started": "2026-12-06T05:45:29Z",
+   "started": "2026-12-07T05:39:33Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -75,7 +75,7 @@
     "not_compared_why": null,
     "ok": false,
     "swept": 6,
-    "versions_checked": 15,
+    "versions_checked": 32,
     "versions_differ": 1
    }
   }
