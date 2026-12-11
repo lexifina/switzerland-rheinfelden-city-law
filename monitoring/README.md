@@ -6,18 +6,26 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Rheinfelden: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-10 00:04 UTC, Rheinfelden: Systematische Sammlung (rheinfelden.tlex.ch): 14 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 70 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `verify-differ`.
+**Letzte Prüfung:** 2026-12-11 15:06 UTC, Rheinfelden: Systematische Sammlung (rheinfelden.tlex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [Rheinfelden: Systematische Sammlung (rheinfelden.tlex.ch)](https://rheinfelden.tlex.ch/) | `<act>/` | täglich | 2026-12-10 00:04 UTC | keine Änderung | beobachtet |
+| [Rheinfelden: Systematische Sammlung (rheinfelden.tlex.ch)](https://rheinfelden.tlex.ch/) | `<act>/` | täglich | 2026-12-10 00:04 UTC | die Prüfung ist fehlgeschlagen | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-11 15:06](checks/2026-12.md#ch-lexwork-rheinfelden-city-20261211t150611z) | lexwork-rheinfelden-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 14:06](checks/2026-12.md#ch-lexwork-rheinfelden-city-20261211t140619z) | lexwork-rheinfelden-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 13:06](checks/2026-12.md#ch-lexwork-rheinfelden-city-20261211t130626z) | lexwork-rheinfelden-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 12:06](checks/2026-12.md#ch-lexwork-rheinfelden-city-20261211t120629z) | lexwork-rheinfelden-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 11:21](checks/2026-12.md#ch-lexwork-rheinfelden-city-20261211t112112z) | lexwork-rheinfelden-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 10:06](checks/2026-12.md#ch-lexwork-rheinfelden-city-20261211t100618z) | lexwork-rheinfelden-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 09:06](checks/2026-12.md#ch-lexwork-rheinfelden-city-20261211t090621z) | lexwork-rheinfelden-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 05:28](checks/2026-12.md#ch-lexwork-rheinfelden-city-20261211t052841z) | lexwork-rheinfelden-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-10 00:04](checks/2026-12.md#ch-lexwork-rheinfelden-city-20261210t000432z) | lexwork-rheinfelden-city | 14 | 0 | 0 | 0 | 70 (0) | keine Änderung `verify-differ` | — |
 | [2026-12-09 15:37](checks/2026-12.md#ch-lexwork-rheinfelden-city-20261209t153740z) | lexwork-rheinfelden-city | 15 | 0 | 0 | 0 | 70 (0) | keine Änderung `verify-differ` | — |
 | [2026-12-08 05:41](checks/2026-12.md#ch-lexwork-rheinfelden-city-20261208t054151z) | lexwork-rheinfelden-city | 13 | 0 | 0 | 0 | 70 (0) | keine Änderung `verify-differ` | — |
