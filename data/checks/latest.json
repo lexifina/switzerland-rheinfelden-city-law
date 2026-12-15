@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-14T15:10:33Z",
+ "generated": "2026-12-15T15:10:03Z",
  "latest": {
   "lexwork-rheinfelden-city|switzerland/aargau/rheinfelden/acts": {
-   "attempt": 9,
+   "attempt": 8,
    "audit": null,
    "census": {},
-   "check_id": "ch-lexwork-rheinfelden-city-20261214T150614Z",
+   "check_id": "ch-lexwork-rheinfelden-city-20261215T150610Z",
    "commits": null,
    "corpus": "switzerland/aargau/rheinfelden/acts",
    "error": "RuntimeError: switzerland-rheinfelden-city-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-14T15:06:16Z",
+   "finished": "2026-12-15T15:06:11Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "lexwork-rheinfelden-city",
-   "started": "2026-12-14T15:06:14Z",
+   "started": "2026-12-15T15:06:10Z",
    "unexplained": 0,
    "verify": null
   }
