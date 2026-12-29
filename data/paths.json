@@ -1,0 +1,54 @@
+{
+"layout": "<part of the systematic collection>/<number>",
+"since": "2026-12-29",
+"note": "Act folders before the layout move were named by the act id (slug); paths maps each id to its folder. \"place\" gives a new act its folder; an act no rule places is held.",
+"paths": {
+"1-1-1": "1/1-1-1",
+"1-2-1-videouberwachungsreglement": "1/1-2-1-videouberwachungsreglement",
+"1-2-2": "1/1-2-2",
+"1-6-1-gkr": "1/1-6-1-gkr",
+"1-6-2-entschadigungsreglement-gemeinderat": "1/1-6-2-entschadigungsreglement-gemeinderat",
+"1-7-1-1-1-verordnung-zum-personalreglement": "1/1-7-1-1-1-verordnung-zum-personalreglement",
+"1-7-1-1-2-richtlinie-personalvertretung": "1/1-7-1-1-2-richtlinie-personalvertretung",
+"1-7-1-1-personalreglement": "1/1-7-1-1-personalreglement",
+"1-7-1-2-informatikreglement": "1/1-7-1-2-informatikreglement",
+"1-7-1-3": "1/1-7-1-3",
+"5-1-1": "5/5-1-1",
+"5-1-2": "5/5-1-2",
+"6-6-1-raumreglement": "6/6-6-1-raumreglement",
+"7-1-2": "7/7-1-2",
+"7-1-2-1": "7/7-1-2-1",
+"7-1-3": "7/7-1-3",
+"7-1-4": "7/7-1-4",
+"7-4-1-1": "7/7-4-1-1",
+"7-4-2-2": "7/7-4-2-2",
+"7-4-3-1": "7/7-4-3-1",
+"7-4-4-1": "7/7-4-4-1",
+"7-4-5-1": "7/7-4-5-1",
+"7-7-1-1": "7/7-7-1-1",
+"7-7-1-2": "7/7-7-1-2",
+"7-7-5-1-1": "7/7-7-5-1-1",
+"7-7-5-1-parkierungsreglement": "7/7-7-5-1-parkierungsreglement",
+"8-2-1": "8/8-2-1",
+"8-2-1-1": "8/8-2-1-1",
+"8-6-1-1-kinderbetreuungs-beitragsverordnung-kibe-bev": "8/8-6-1-1-kinderbetreuungs-beitragsverordnung-kibe-bev",
+"8-6-1-kinderbetreuungs-beitragsreglement-kibe-ber": "8/8-6-1-kinderbetreuungs-beitragsreglement-kibe-ber",
+"8-7-1": "8/8-7-1",
+"9-4-1-kurtaxenreglement": "9/9-4-1-kurtaxenreglement"
+},
+"place": [
+[
+"([0-9])[0-9a-z-]*",
+"\\1/\\g<0>"
+],
+[
+"ls-([0-9])[0-9a-z-]*",
+"\\1/\\g<0>"
+],
+[
+"([a-z]+)-[0-9a-z-]+",
+"\\1/\\g<0>"
+]
+],
+"unplaced": "hold"
+}
